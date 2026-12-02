@@ -27,6 +27,7 @@ public static class SubtitleExtractor
     private static readonly Dictionary<string, string> Iso1Map = new(StringComparer.OrdinalIgnoreCase)
     {
         ["eng"] = "en",
+        ["English"] = "en",
         ["fra"] = "fr",
         ["fre"] = "fr",
         ["deu"] = "de",
