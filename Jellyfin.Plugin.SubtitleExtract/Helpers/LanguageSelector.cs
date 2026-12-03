@@ -15,7 +15,7 @@ public class LanguageSelector : ILanguageSelector
     private static readonly Dictionary<string, string> Aliases =
         new(StringComparer.OrdinalIgnoreCase)
         {
-            ["en"] = "eng", ["eng"] = "eng", ["English"] = "eng"
+            ["en"] = "eng", ["eng"] = "eng", ["English"] = "eng",
             ["fr"] = "fre", ["fre"] = "fre", ["fra"] = "fre",
             ["de"] = "ger", ["ger"] = "ger", ["deu"] = "ger",
             ["es"] = "spa", ["spa"] = "spa",
